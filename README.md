@@ -6,7 +6,7 @@
 [![PyPI version](https://img.shields.io/pypi/v/parsel-text.svg)](https://pypi.org/project/parsel-text/)
 [![Python versions](https://img.shields.io/pypi/pyversions/parsel-text.svg)](https://pypi.org/project/parsel-text/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
-[![DeepWiki](https://deepwiki.com/badge.svg)](https://deepwiki.com/carlosplanchon/parsel-text)
+[![DeepWiki](https://img.shields.io/badge/Ask-DeepWiki-0394de.svg?labelColor=1e1b1b)](https://deepwiki.com/carlosplanchon/parsel-text)
 
 `parsel_text` is a Python library designed to simplify the extraction of text data from HTML or XML documents using XPath queries on `parsel` Selector objects. It provides a straightforward interface to obtain and optionally fix mojibake (garbled text due to encoding issues).
 
