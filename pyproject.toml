@@ -42,7 +42,7 @@ Repository = "https://github.com/carlosplanchon/parsel-text.git"
 packages = ["parsel_text"]
 
 [dependency-groups]
-dev = ["pytest>=8", "beautifulsoup4>=4.6.2"]
+dev = ["pytest>=9.0.3", "beautifulsoup4>=4.6.2"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]
